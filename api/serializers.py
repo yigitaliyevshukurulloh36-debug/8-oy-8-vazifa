@@ -122,6 +122,3 @@ class MovieUserSerializer(serializers.ModelSerializer):
         model = Movie
         exclude = ['image',]
         depth = 2
-
-git config --global user.name "https://github.com/yigitaliyevshukurulloh36-debug"
-git config --global user.email "yigitaliyevshukurulloh36@gmail.com"
